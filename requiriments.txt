@@ -1,3 +1,5 @@
 pip install datasets
 pip install sentence_transformers
 pip install numpy
+pip install torch_geometric
+pip install scikit-learn

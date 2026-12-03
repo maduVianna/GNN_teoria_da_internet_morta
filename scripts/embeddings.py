@@ -12,7 +12,7 @@ def get_embeddings(texts):
 
 def main():
     texts = []
-    with open('../data/inputs/train.json', 'r') as f:
+    with open('../data/inputs/validation.json', 'r') as f:
         data = json.load(f)
 
     for item in data:
@@ -22,7 +22,7 @@ def main():
     print(embeddings)
 
     #Salvando embeddings em um arquivo .npy (para não precisar recalcular toda vez que rodar o código)
-    np.save('../data/embeddings/train_embeddings.npy', embeddings)
+    np.save('../data/embeddings/validation_embeddings.npy', embeddings)
 
 
 if __name__ == "__main__":
