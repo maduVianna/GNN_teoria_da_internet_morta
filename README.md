@@ -4,7 +4,7 @@ K = 3.
 Learning rate: 0.001.
 Épocas: 100.
 Métricas finais de validação e teste.
-Versão do código utilizada.
+
 
 ## Treinamento e gráficos comparativos
 
